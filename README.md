@@ -88,7 +88,7 @@ EasyFontとEasyGXTの導入後、一度ゲームを起動して設定ファイ�
 - Rockstar Games / DMA Design — Grand Theft Auto III
 - CharlesVercetti — EasyFont / EasyGXT
 - GTASA-ACCHS / CN.resource — 日本語テキストの参照元
-- OpenAI Codex — データ変換・設定ファイル作成・開発支援
+
 
 ## Disclaimer
 
