@@ -8,6 +8,12 @@ EasyFontとEasyGXTを利用して日本語の描画を実現し、SilentPatchや
 
 ゲーム本体の実行ファイルを変更することなく、日本語でリバティーシティを楽しむことができます。
 
+## ダウンロード
+
+[![GTA III 日本語化MOD をダウンロード](https://img.shields.io/badge/Download-GTA3_JP-2ea44f?style=for-the-badge&logo=github)](https://github.com/JPKEZ/GTA3-Japanese-Localization/releases/latest/download/GTA3.JP.zip) [![EasyFont をダウンロード](https://img.shields.io/badge/Download-EasyFont-0969da?style=for-the-badge&logo=github)](https://github.com/JPKEZ/GTA3-Japanese-Localization/releases/latest/download/EasyFont.zip) [![EasyGXT をダウンロード](https://img.shields.io/badge/Download-EasyGXT-0969da?style=for-the-badge&logo=github)](https://github.com/JPKEZ/GTA3-Japanese-Localization/releases/latest/download/EasyGXT.zip) [![README.txt をダウンロード](https://img.shields.io/badge/Download-README.txt-57606a?style=for-the-badge&logo=github)](https://github.com/JPKEZ/GTA3-Japanese-Localization/releases/latest/download/README.txt)
+
+初めて導入する方は、下の「必須MOD」をご確認ください。EasyFontとEasyGXTを導入済みの方は、緑の「GTA3 JP」から日本語化データをダウンロードできます。
+
 ## 特徴
 
 - ミッション字幕の日本語化
