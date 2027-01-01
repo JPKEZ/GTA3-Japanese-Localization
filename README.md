@@ -10,15 +10,22 @@ EasyFontとEasyGXTを利用して日本語の描画を実現し、SilentPatchや
 
 ## ダウンロード
 
-### v1.0.1 に更新する方
+### 最新版 v1.0.2
 
-**[GTA3-JP-Update-v1.0.1.zip](https://github.com/JPKEZ/GTA3-Japanese-Localization/raw/refs/heads/main/updates/v1.0.1/GTA3-JP-Update-v1.0.1.zip)** をダウンロードしてください。v1.0.0 を導入済みなら、この更新用ZIPだけで進められます。
+**[GTA3-JP-Update-v1.0.2.zip](https://github.com/JPKEZ/GTA3-Japanese-Localization/raw/refs/heads/main/updates/v1.0.2/GTA3-JP-Update-v1.0.2.zip)** — ミッション字幕、操作説明、統計などを更新しました。
 
-[修正内容と更新手順](#v101-への更新方法) ・ [リリース一覧](https://github.com/JPKEZ/GTA3-Japanese-Localization/releases)
+| 現在の状態 | 必要な手順 |
+|---|---|
+| 日本語化 v1.0.1 を導入済み | [v1.0.2 の更新](#v102-への更新方法) だけで完了です。 |
+| 日本語化 v1.0.0 を導入済み | [v1.0.1 の表示調整](#v101-への更新方法) を先に適用してから v1.0.2 に更新します。 |
+| 初めて導入する | 下の基本ファイルで日本語化してから、v1.0.1、v1.0.2 の順に更新します。 |
+| v1.0.2 テスト3を導入済み | 正式版のテキストは同じです。再適用は不要です。 |
+
+[修正内容と更新手順](https://github.com/JPKEZ/GTA3-Japanese-Localization/tree/main/updates/v1.0.2) ・ [リリース一覧](https://github.com/JPKEZ/GTA3-Japanese-Localization/releases)
 
 ### 初めて導入する方
 
-先に[必須MOD](#必須mod)と以下の基本ファイルを導入し、日本語化を確認してから v1.0.1 に更新してください。
+[必須MOD](#必須mod) と以下の基本ファイルを用意し、[インストール方法](#インストール方法) に沿って導入してください。
 
 - [GTA3.JP.zip](https://github.com/JPKEZ/GTA3-Japanese-Localization/releases/download/Ver1.00/GTA3.JP.zip) — 日本語化データ（v1.0.0）
 - [EasyFont.zip](https://github.com/JPKEZ/GTA3-Japanese-Localization/releases/download/Ver1.00/EasyFont.zip) — フォント表示
@@ -62,7 +69,7 @@ EasyFontとEasyGXTの導入後、一度ゲームを起動して設定ファイ�
 ## インストール方法
 
 1. 上の「ダウンロード」から `GTA3.JP.zip` をダウンロードして解凍します。
-2. `01_Japanese` フォルダを開きます。
+2. 日本語メニューなら `01_Japanese`、英語メニューなら `02_EnglishMenus` を開きます。
 3. `charlesvercetti_mods` を `gta3.exe` と同じディレクトリにコピーして上書きします。
 4. ゲームを起動します。
 5. OPTIONS → LANGUAGE → SPANISH を選択します。
@@ -80,6 +87,8 @@ EasyFontとEasyGXTの導入後、一度ゲームを起動して設定ファイ�
 | 03_Restore | 日本語化前の設定に復元 |
 
 ## v1.0.1 への更新方法
+
+[GTA3-JP-Update-v1.0.1.zip](https://github.com/JPKEZ/GTA3-Japanese-Localization/raw/refs/heads/main/updates/v1.0.1/GTA3-JP-Update-v1.0.1.zip) を使って、ミッション名や新聞字幕の表示を調整します。v1.0.1 を適用済みの方は [v1.0.2 への更新方法](#v102-への更新方法) に進んでください。
 
 1. ゲームを終了し、更新用ZIPをゲームフォルダーの外で展開します。`GTA3-JP-Update.html` を Edge または Chrome で開きます。
 2. ゲームフォルダーから直したい項目のファイルを選び、「上書き用・復元用ZIPを保存」を押します。
@@ -102,6 +111,27 @@ EasyFontとEasyGXTの導入後、一度ゲームを起動して設定ファイ�
 - 冒頭の「Give Me Liberty」でミッション名と影が二重に見える問題を、16:10 向けに調整しました。
 - オープニングの新聞字幕が横に引き伸ばされる問題を修正しました。
 - 新聞字幕の背後にずれて表示される黒い帯を取り除きました。
+
+## v1.0.2 への更新方法
+
+1. ゲームを終了し、[更新用ZIP](https://github.com/JPKEZ/GTA3-Japanese-Localization/raw/refs/heads/main/updates/v1.0.2/GTA3-JP-Update-v1.0.2.zip) をゲームフォルダーの外に展開します。
+2. 現在の `charlesvercetti_mods/EasyGXT/gxt.csv` を別の場所にバックアップします。
+3. 日本語メニューなら `01_Japanese`、英語メニューなら `02_EnglishMenus` を開きます。字幕はどちらも日本語です。
+4. 中の `charlesvercetti_mods` を `gta3.exe` と同じ場所にコピーします。既存フォルダーと統合し、`gxt.csv` を上書きしてください。
+
+ゲーム内の言語設定はこれまでどおりスペイン語枠を使い、字幕を有効にしてください。メニューの言語を変更するときは、今回のZIPのもう一方のフォルダーから上書きします。
+
+元に戻すには、ゲームを終了し、手順2のバックアップを上書きします。標準の v1.0.1 に戻す場合は、`03_Restore_v1.0.1` の中から以前のメニューの種類を選び、手順4と同じ方法でコピーしてください。
+
+### v1.0.2 の修正内容
+
+- 車内からの射撃やサイレンの鳴らし方、ダッシュ、狙撃の操作説明を修正しました。
+- ヘッドショットが必要な目標や、ミッションに失敗した理由を分かりやすくしました。
+- 病院や警察署の説明に、武器を失うことを追記しました。
+- 一部の字幕を旧PC版の音声に合わせ、誤字や地名の表記揺れを修正しました。
+- 統計やミッション記録の表記を見直し、英語メニューに混在していた日本語を修正しました。
+
+v1.0.1 と比較して、日本語メニュー版は149項目、英語メニュー版は249項目を変更しました。両版の共通項目を含みます。フォントの変更はありません。
 
 ## 既知の問題
 
