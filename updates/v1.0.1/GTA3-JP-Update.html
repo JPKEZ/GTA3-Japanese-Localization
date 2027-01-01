@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>GTA III | 日本語化アップデート 1.0.1</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#13191c;color:#f4f2ea;font:16px/1.75 system-ui,"Yu Gothic UI",sans-serif}
+main{max-width:730px;margin:auto;padding:5vh 22px}header{border-bottom:1px solid #576063;letter-spacing:.13em;font-weight:700;font-size:13px;padding:8px 0;color:#b2c2c5;display:flex;justify-content:space-between}
+strong,b,code{color:#faf9f4}code{font-size:.95em;overflow-wrap:anywhere} h1{font-size:clamp(26px,5vw,35px);line-height:1.35;letter-spacing:.04em;margin:25px 0 8px}p{margin:6px 0;color:#bfcbce}em{color:#fac956;font-style:normal}h2{font-size:18px;margin:21px 0 5px}ol{padding-left:1.5em;color:#c2d0d3;margin:0}li{padding:3px 0}
+section{padding:22px;border:1px dashed #779299;background:#1e282c;border-radius:10px;margin:22px 0 16px}section.hover{border-color:#fac956}
+input{width:100%;font:inherit;color:#d5e1e5}input::file-selector-button,a{display:inline-block;border:0;cursor:pointer;background:#ffcd58;color:#14191c;border-radius:6px;padding:10px 16px;font-weight:bold;text-decoration:none;font-size:16px;margin-right:12px}
+a[hidden]{display:none}a{margin-top:14px;background:#7de5cc}#status{margin-top:13px;font-size:15px}.fail{color:#ffac94}small{display:block;font-size:13px;line-height:1.65;color:#a2b4ba;margin-top:18px}details{margin-top:22px;border-top:1px solid #455257;padding-top:14px;color:#afbec2;font-size:14px}summary{cursor:pointer;font-weight:700}details code{display:block;word-break:break-all;font-size:12px}
+section{margin:12px 0;padding:13px 16px;border:1px solid #435057}section p{font-size:14px}section code{color:#c5d4da;font-size:13px;overflow-wrap:anywhere}button{font:inherit;float:right;background:none;border:0;text-decoration:underline;color:#cad8de;cursor:pointer;font-size:14px;padding:4px}label{display:block;font-weight:700}input{font-size:14px}input::file-selector-button{font-size:14px;padding:7px 12px}a{display:block;text-align:center}h1{margin-top:16px}p.ready{color:#7de5cc}h2{font-size:17px}
+</style></head>
+<body><main>
+<header><span>GTA III　/　JP</span><em>v1.0.1</em></header>
+<h1>日本語化アップデート</h1>
+<p>v1.0.0 導入済みの旧PC版が対象です。ゲームを終了し、下のファイルを選んでください。必要な項目だけでも更新できます。</p>
+<p>処理はこの端末内で完結します。元のファイルは直接変更しません。</p>
+<section>
+<button type="button" data-clear="csv">外す</button>
+<label for="csv">01　メニューとセーブ日時</label>
+<code>charlesvercetti_mods\EasyGXT\gxt.csv</code>
+<input type="file" id="csv" accept=".csv">
+<p id="csv-msg" role="status">日本語・英語メニューの両方に対応</p>
+</section>
+<section>
+<button type="button" data-clear="ui">外す</button>
+<label for="ui">02　ミッション名の二重表示</label>
+<code>scripts\ui_config.ini</code>
+<input type="file" id="ui" accept=".ini">
+<p id="ui-msg" role="status">16:10 向け。地名・車名の大きさと位置も変わります。</p>
+</section>
+<section>
+<button type="button" data-clear="scm">外す</button>
+<label for="scm">03　新聞字幕の横伸び・黒い背景</label>
+<code>data\main.scm</code>
+<input type="file" id="scm" accept=".scm">
+<p id="scm-msg" role="status">対応する版のみ。新聞の表示設定は他言語にも影響します。</p>
+</section>
+<noscript>展開後のHTMLを、JavaScriptの使えるブラウザで開いてください。</noscript>
+<p id="summary" role="status">ファイルを選ぶと、内容を自動で照合します。</p>
+<a id="save" hidden>上書き用・復元用ZIPを保存</a>
+<h2>保存したZIPの使い方</h2>
+<ol>
+<li>ゲームの外でZIPを展開します。<code>02_Restore</code> は復元用に保管してください。</li>
+<li><code>01_Apply</code> の中身を <code>gta3.exe</code> のあるフォルダーにコピーし、同名ファイルを上書きします。</li>
+<li>元に戻すときは、ゲームを終了し <code>02_Restore</code> の中身だけを同じ場所へ上書きします。</li>
+</ol>
+<small>生成したZIPには選択したゲームデータが含まれます。個人用に保管してください。更新前後のファイルをSHA-256で照合します。</small>
+</main><script id="core">
+"use strict";
+const types = {
+ csv: {path:"charlesvercetti_mods/EasyGXT/gxt.csv",limit:1600000,variants:[
+  ["8b9b29e782fbee94e83bd63ff640016948086db40f5de1c23270fae01650cde2","49b5e79df7a5db73bf2df1b3979e23db0649419ee89e9a60c18d99dd4a3e6364","日本語メニュー"],
+  ["c92ad744873d91300f8d6bc64572305556b3a9152323856731b62fcefcf400f4","8f47fc45da76c3a0529234d1b9e31c0af23a75a66a1aa599a754b063f64b6605","英語メニュー"]
+ ]},
+ ui: {path:"scripts/ui_config.ini",limit:8192,variants:[
+  ["c6080871d04ad1242b20b990867f6415989dbe6b4a58ae648b3d455414beb2b8","a55b49a1c23b0ccd60e5c75f266ecfa025ebe6003f7ce646ab37c5e2046c9fcf","16:10 用表示位置"]
+ ]},
+ scm: {path:"data/main.scm",limit:606553,variants:[
+  ["e4f809e770418842565c86d133edf88f42c85d61a4825d1322cd70c584d17e96","1623dfa38f57fd9ef1003c8bd604d93f703c4e19e9994a99353a8a09a70d4891","新聞字幕"],
+  ["946b9ec7771bbc3c0ca936f6db4afe8595cead9f258072fd141d547298db2c39","1623dfa38f57fd9ef1003c8bd604d93f703c4e19e9994a99353a8a09a70d4891","新聞字幕（Test 2 から更新）"]
+ ]}
+};
+async function sha(data){
+ if(!globalThis.crypto?.subtle)throw Error("照合機能が使えません。HTMLを展開し、EdgeかChromeで開いてください。");
+ const hash=await crypto.subtle.digest("SHA-256",data);
+ return Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,"0")).join("");
+}
+function revisedCSV(b){
+ const months="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+ const src=new TextDecoder("utf-16le",{ignoreBOM:true,fatal:true}).decode(b);
+ const edited=src.split("\r\n").map(row=>{
+   const key=row.split(",",3)[2],pos=row.lastIndexOf(",")+1;
+   if(key==="FEM_MM" && row.slice(pos)!=="MAIN MENU")return row.slice(0,pos)+"メインメニュー";
+   const mon=months.find(m=>m.toUpperCase()===key);
+   return mon?row.slice(0,pos)+mon:row;
+ }).join("\r\n");
+ const out=new Uint8Array(edited.length*2);
+ for(let i=0;i<edited.length;i++){
+   const c=edited.charCodeAt(i);
+   out[2*i]=c&255;out[2*i+1]=c>>>8;
+ }
+ return out;
+}
+function revisedUI(b){
+ const ini=new TextDecoder().decode(b)
+   .replace("MissionBottom=80","MissionBottom=120")
+   .replace("ZoneVehicleMissionScale=0.60 1.20","ZoneVehicleMissionScale=1.06 1.36")
+   .replace("ZoneVehicleMissionRight=20","ZoneVehicleMissionRight=24");
+ return new TextEncoder().encode(ini);
+}
+function revisedPaper(b){
+ const out=b.slice();
+ // Only the PAPER1 title's width, height and background flag.
+ out[117866]=5;out[117869]=26;out[117889]=0;
+ return out;
+}
+async function patch(type,input){
+ const spec=types[type];
+ if(input.byteLength>spec.limit||!input.byteLength)throw Error("サイズが対応範囲外です。");
+ const digest=await sha(input);
+ if(spec.variants.some(v=>v[1]===digest))return null;
+ const variant=spec.variants.find(v=>v[0]===digest);
+ if(!variant)throw Error(type==="csv"?"対象外です。v1.0.0の01または02を導入し、そのgxt.csvを選んでください。":"他の版または変更済みです。この項目を外すと他の修正だけ適用できます。");
+ const output=({csv:revisedCSV,ui:revisedUI,scm:revisedPaper})[type](input);
+ if(await sha(output)!==variant[1])throw Error("出力が検証済みの内容と一致しません。");
+ return {input,output,path:spec.path,label:variant[2]};
+}
+// Uncompressed ZIP, plain ASCII paths. All output stays on the user's device.
+function zip(entries){
+  const text=new TextEncoder(), parts=[], directory=[];
+  const u16=v=>[v&255,(v>>>8)&255], u32=v=>[...u16(v),...u16(v>>>16)];
+  let off=0, dirSize=0;
+  for(const [path,bytes] of entries){
+    let crc=-1;
+    for(const x of bytes){crc^=x;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}
+    const name=text.encode(path);
+    const fields=[...u16(20),...u16(0),...u16(0),...u16(0),...u16(0x5e21),...u32(~crc),...u32(bytes.length),...u32(bytes.length),...u16(name.length),...u16(0)];
+    const hdr=new Uint8Array([80,75,3,4,...fields,...name]);
+    const dir=new Uint8Array([80,75,1,2,...u16(20),...fields,...u16(0),...u16(0),...u16(0),...u32(0),...u32(off),...name]);
+    parts.push(hdr,bytes);directory.push(dir);off+=hdr.length+bytes.length;dirSize+=dir.length;
+  }
+  const footer=new Uint8Array([80,75,5,6,0,0,0,0,...u16(entries.length),...u16(entries.length),...u32(dirSize),...u32(off),0,0]);
+  return new Blob([...parts,...directory,footer],{type:"application/zip"});
+}
+
+function packageUpdate(items){
+ const entries=[];
+ for(const item of items){
+   if(!item)continue;
+   entries.push(["01_Apply/"+item.path,item.output],["02_Restore/"+item.path,item.input]);
+ }
+ if(!entries.length)throw Error("更新対象がありません。");
+ return zip(entries);
+}
+</script><script>
+const el=id=>document.getElementById(id);
+const save=el("save"),statusBox=el("summary");
+const prompts={},ids=Object.keys(types);
+let run=0,previousURL;
+async function update(){
+ const ticket=++run;
+ save.hidden=true;save.removeAttribute("href");
+ if(previousURL){URL.revokeObjectURL(previousURL);previousURL=null;}
+ statusBox.textContent="照合中…";
+ let failed=false,already=0;
+ const items=[];
+ for(const id of ids){
+  const f=el(id).files[0],hint=el(id+"-msg");
+  hint.className="";hint.textContent=prompts[id];
+  if(!f)continue;
+  try{
+   if(f.name.toLowerCase()!==types[id].path.split("/").pop())throw Error("上に表示された名前のファイルを選んでください。");
+   if(f.size>types[id].limit)throw Error("ファイルのサイズが対応範囲外です。");
+   const item=await patch(id,new Uint8Array(await f.arrayBuffer()));
+   if(ticket!==run)return;
+   if(item)items.push(item);else already++;
+   hint.className="ready";hint.textContent=item?item.label+"　照合済み":"適用済みのためスキップします。";
+  }catch(e){
+   if(ticket!==run)return;
+   hint.className="fail";hint.textContent=e.message;failed=true;
+  }
+ }
+ if(failed){statusBox.textContent="対象外のファイルを選び直すか「外す」を押してください。";return;}
+ if(!items.length){statusBox.textContent=already?"選択した項目はすべて適用済みです。":"更新するファイルを選んでください。";return;}
+ previousURL=URL.createObjectURL(packageUpdate(items));
+ save.href=previousURL;save.download="GTA3-JP-1.0.1-local.zip";
+ save.hidden=false;
+ statusBox.textContent=items.length+" 項目を更新できます。保存後に下の手順で適用してください。";
+}
+for(const id of ids){
+ prompts[id]=el(id+"-msg").textContent;
+ el(id).value="";el(id).onchange=update;
+}
+for(const b of document.querySelectorAll("[data-clear]")){
+ b.onclick=()=>{el(b.dataset.clear).value="";update()};
+}
+</script></body></html>
