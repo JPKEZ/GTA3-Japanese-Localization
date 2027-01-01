@@ -7,6 +7,14 @@
 - **v1.0.0 から更新する方**　ミッション名と新聞字幕の表示調整は [v1.0.1 の手順](https://github.com/JPKEZ/GTA3-Japanese-Localization/tree/main/updates/v1.0.1) で先に適用してください。v1.0.2 の更新対象は `gxt.csv` のみです。
 - **初めての方**　[必須MODと基本ファイル](https://github.com/JPKEZ/GTA3-Japanese-Localization#必須mod) を導入し、v1.0.1、v1.0.2 の順で更新してください。Definitive Edition には対応していません。
 
+## コントローラーでのプレイについて
+
+**日本語字幕とコントローラーで、もう一度リバティーシティへ。**
+
+[GInput](https://silentsblog.com/mods/gta-iii/) を併用したコントローラー操作を実機で確認しました。GInput は任意の追加MODです。日本語化の配布ZIPには含まれていません。
+
+一部の字幕にはまだ不自然な訳や読みにくい箇所が残っています。今後も音声やゲーム画面に合わせて、訳文と改行を改善していきます。
+
 ## 更新方法
 
 1. ゲームを終了し、[更新用ZIP](https://github.com/JPKEZ/GTA3-Japanese-Localization/raw/refs/heads/main/updates/v1.0.2/GTA3-JP-Update-v1.0.2.zip) をゲームフォルダーの外に展開します。

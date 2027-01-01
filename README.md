@@ -1,12 +1,14 @@
 # GTA3-Japanese-Localization
-Unofficial Japanese localization for Grand Theft Auto III (Classic PC v1.0) using EasyFont and EasyGXT. Features Japanese subtitles, menus, and in-game instructions. Tested with SilentPatch and SkyGfx. GTA3日本語MOD
 
+**日本語字幕とコントローラーで、もう一度リバティーシティへ。**
 
-Grand Theft Auto III（オリジナルPC版）向けの非公式日本語化MODです。
+Grand Theft Auto III（オリジナルPC版 v1.0）のミッション字幕、メニュー、操作説明を日本語化する非公式MODです。[GInput](https://silentsblog.com/mods/gta-iii/) を併用し、日本語字幕を表示しながらコントローラーでプレイできることを実機で確認しました。
 
-EasyFontとEasyGXTを利用して日本語の描画を実現し、SilentPatchやSkyGfxなどの既存MODと日本語化を両立させることを目的としています。
+GInput は任意の追加MODです。コントローラーで遊ぶ場合は[別途導入してください](#コントローラーで遊ぶには)。
 
-ゲーム本体の実行ファイルを変更することなく、日本語でリバティーシティを楽しむことができます。
+一部の字幕にはまだ不自然な訳や読みにくい箇所が残っています。今後も音声やゲーム画面に合わせて、訳文と改行を改善していきます。[気になる字幕を報告する](https://github.com/JPKEZ/GTA3-Japanese-Localization/issues)
+
+Unofficial Japanese localization for GTA III (Classic PC v1.0) using EasyFont and EasyGXT. Tested with SilentPatch, SkyGfx and optional GInput controller support.
 
 ## ダウンロード
 
@@ -34,12 +36,14 @@ EasyFontとEasyGXTを利用して日本語の描画を実現し、SilentPatchや
 
 ## 特徴
 
+- ゲーム本体の実行ファイルを変更せずに日本語化
 - ミッション字幕の日本語化
 - メニュー・ゲーム内ヘルプの日本語化
 - PC版に合わせた操作説明の修正
 - Unicodeによる日本語表示
 - 英語と日本語の切り替えに対応
 - 英語メニュー＋日本語字幕にも対応
+- GInput 併用でコントローラー操作に対応（実機確認済み）
 - 日本語化用の追加DLL・ASI・EXEは不要
 - 日本語化前の状態に戻すための復元用データを同梱
 
@@ -53,6 +57,7 @@ EasyFontとEasyGXTを利用して日本語の描画を実現し、SilentPatchや
 - SkyGfx
 - EasyFont v1.2
 - EasyGXT v1.2
+- GInput（任意、コントローラー操作の確認に使用）
 
 ※ Definitive Editionには対応していません。
 
@@ -65,6 +70,10 @@ EasyFontとEasyGXTを利用して日本語の描画を実現し、SilentPatchや
 - EasyGXT v1.2
 
 EasyFontとEasyGXTの導入後、一度ゲームを起動して設定ファイルを生成してください。
+
+## コントローラーで遊ぶには
+
+[Silent’s Blog の GTA III ページ](https://silentsblog.com/mods/gta-iii/) から「GInput」を別途導入してください。XInput 対応のコントローラーでプレイできます。キーボードとマウスで遊ぶ方は、この手順を省略できます。
 
 ## インストール方法
 
@@ -152,6 +161,7 @@ v1.0.1 と比較して、日本語メニュー版は149項目、英語メニュ�
 
 - Rockstar Games / DMA Design — Grand Theft Auto III
 - CharlesVercetti — EasyFont / EasyGXT
+- Silent — GInput（任意）
 - GTASA-ACCHS / CN.resource — 日本語テキストの参照元
 - 傾城劍舞、慕黒 — 参照元の技術クレジット
 
